@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+admin.json
+attendance.json
+dataset/*
+!dataset/.gitkeep
+output/*
+!output/.gitkeep
+unknown/*
+!unknown/.gitkeep
+database/enroll.json
+*.whl
