@@ -2,6 +2,10 @@
 
 Desktop attendance management application based on face recognition, written in Python with a Tkinter interface.
 
+## Origin
+
+This project is based on an existing face recognition attendance template. I used it as a starting point for a tutoring project and worked on adapting it. The original author is not credited here because the template came without attribution; if you recognize it, please open an issue so that proper credit and licensing can be added.
+
 ## Features
 
 - Administrator login screen
